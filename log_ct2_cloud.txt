@@ -3,3 +3,4 @@
 [2026-12-28 02:04] Kết thúc lượt: 11 vòng, khoảng kiểm TB 20.3s, max 20.5s, vốn 490.37$, lệnh mở 0
 [2026-12-28 02:04] Khởi động lượt CT-2.0 OKX — vốn 490.37$, 0 lệnh mở, hở với lần kiểm cuối 14s, hạn 2026-12-28 02:08
 [2026-12-28 02:07] Kết thúc lượt: 11 vòng, khoảng kiểm TB 20.2s, max 20.4s, vốn 490.37$, lệnh mở 0
+[2026-12-28 02:08] Khởi động lượt CT-2.0 OKX — vốn 490.37$, 0 lệnh mở, hở với lần kiểm cuối 48s, hạn 2026-12-28 07:53
