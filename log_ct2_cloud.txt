@@ -18,3 +18,4 @@
 [2026-12-28 16:00] VÀO SHORT XRPUSDT @ 0.75872 SL 0.800361 qty 112.57 rủi ro 4.69$ (nến 2026-12-28 12:00, trễ 15s)
 [2026-12-28 16:00] ⚠ gửi Telegram lỗi: URLError
 [2026-12-28 16:00] Nến 2026-12-28 12:00 xong | vốn 490.02$ | sụt 4.0% | lệnh mở 2 | rủi ro mở 9.38$
+[2026-12-28 19:58] Kết thúc lượt: 1011 vòng, khoảng kiểm TB 20.5s, max 60.7s, vốn 490.28$, lệnh mở 2
