@@ -14,3 +14,4 @@
 [2026-12-28 08:28] Khởi động lượt CT-2.0 OKX — vốn 490.33$, 1 lệnh mở, hở với lần kiểm cuối 14s, hạn 2026-12-28 14:13
 [2026-12-28 12:00] Nến 2026-12-28 08:00 xong | vốn 490.11$ | sụt 4.0% | lệnh mở 1 | rủi ro mở 4.70$
 [2026-12-28 14:13] Kết thúc lượt: 1012 vòng, khoảng kiểm TB 20.4s, max 66.7s, vốn 490.33$, lệnh mở 1
+[2026-12-28 14:13] Khởi động lượt CT-2.0 OKX — vốn 490.33$, 1 lệnh mở, hở với lần kiểm cuối 26s, hạn 2026-12-28 19:58
