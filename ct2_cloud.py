@@ -564,9 +564,10 @@ def git_commit(msg):
 def telegram(msg):
     tok, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     if not tok or not chat:
-        return
+        return False
     data = urllib.parse.urlencode({"chat_id": chat, "text": msg}).encode()
     urllib.request.urlopen(urllib.request.Request(f"https://api.telegram.org/bot{tok}/sendMessage", data=data), timeout=20).read()
+    return True
 
 
 def main():
@@ -577,8 +578,8 @@ def main():
     ap.add_argument("--thu-tele", action="store_true")
     a = ap.parse_args()
     if a.thu_tele:
-        telegram("CT2 đã chuyển lên GitHub – tin thử")
-        print("đã gửi tin thử")
+        ok = telegram("CT2 đã chuyển lên GitHub – tin thử")
+        print("đã gửi tin thử" if ok else "⚠ thiếu secret TELEGRAM_* – không gửi")
         return
     bot = Bot(OkxApi(), committer=git_commit if a.git else None, notifier=telegram)
     bot.chay(a.phut, a.giay)
