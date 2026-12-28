@@ -7,7 +7,7 @@
   Khởi động mỗi lượt xét bù khoảng trống bằng nến 1m. Commit state mỗi ~12 phút và khi kết thúc.
 - `ct2_cloud_test.py`: self-test (API giả).
 - Sổ: `state_ct2.json`, `trades_live_ct2.csv` (tên coin dạng Binance, nối tiếp bot local), `log_ct2_cloud.txt` (giờ UTC).
-- Workflow `.github/workflows/ct2.yml`: cron `*/30`, concurrency `ct2-bot` (không chạy chồng; lượt mới xếp hàng).
+- Workflow `.github/workflows/ct2.yml`: cron `*/30` (dự phòng) + mỗi lượt tự hẹn lượt kế (`gh workflow run`), concurrency `ct2-bot` (không chạy chồng; lượt mới xếp hàng).
   Telegram khi vào/ra lệnh qua secrets `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`.
 - GitHub tắt lịch sau 60 ngày repo không hoạt động; bot commit state đều nên không bị tắt (nếu bị tắt: bật lại ở tab Actions).
 
