@@ -17,6 +17,7 @@ on:
 
 permissions:
   contents: write
+  actions: write      # de luot nay tu hen luot ke tiep (workflow_dispatch)
 
 # Luon chi 1 phien: luot moi XEP HANG (khong huy luot dang chay), noi tiep ngay khi luot cu ket thuc.
 concurrency:
@@ -34,6 +35,7 @@ jobs:
           fetch-depth: 1
       - name: Cau hinh git
         run: |
+          echo "T0=$(date +%s)" >> "$GITHUB_ENV"
           git config user.name "ct2-bot"
           git config user.email "ct2-bot@users.noreply.github.com"
           git pull --rebase -q
@@ -52,3 +54,12 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python3 -X utf8 -B -u ct2_cloud.py --git --giay 20 --phut "${{ inputs.phut || '345' }}"
+      - name: Hen luot ke tiep (noi tiep ngay khi luot nay xong; lich */30 la du phong)
+        if: ${{ always() && !(github.event_name == 'workflow_dispatch' && inputs.thu_tele) }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # chong vong lap nong neu luot loi ngay tu dau
+          if [ $(( $(date +%s) - ${T0:-0} )) -lt 180 ]; then sleep 240; fi
+          gh workflow run ct2.yml -R "${{ github.repository }}" --ref main || echo "khong hen duoc luot ke (lich */30 se chay)"
+
