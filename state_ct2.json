@@ -15,8 +15,8 @@
    "risk0": 4.697008271581331,
    "trailed": false,
    "fund_from": 1798444808611,
-   "bar_xet": 1798430400000,
-   "m1_xong": 1798458900000,
+   "bar_xet": 1798444800000,
+   "m1_xong": 1798459620000,
    "nen_tin_hieu": 1798430400000
   }
  },
@@ -27,15 +27,15 @@
  },
  "killed": false,
  "kill_t": null,
- "last_bar": 1798430400000,
- "t_kiem": 1798458986381,
+ "last_bar": 1798444800000,
+ "t_kiem": 1798459707384,
  "nguon": "OKX USDT-SWAP (GitHub Actions)",
  "luot": {
   "bat_dau": 1798446509569,
   "ho_truoc_s": 13.708,
-  "vong": 612,
-  "khoang_tb_s": 20.4,
-  "khoang_max_s": 20.7
+  "vong": 645,
+  "khoang_tb_s": 20.5,
+  "khoang_max_s": 66.7
  },
  "lich_su_luot": [
   {
