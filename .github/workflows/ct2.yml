@@ -1,0 +1,54 @@
+name: CT2 OKX gia lap
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+    inputs:
+      phut:
+        description: 'So phut chay luot nay (mac dinh 345 = 5h45m)'
+        required: false
+        default: '345'
+      thu_tele:
+        description: 'Chi gui 1 tin Telegram thu roi thoat'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+# Luon chi 1 phien: luot moi XEP HANG (khong huy luot dang chay), noi tiep ngay khi luot cu ket thuc.
+concurrency:
+  group: ct2-bot
+  cancel-in-progress: false
+
+jobs:
+  chay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main            # lay dau nhanh MOI NHAT (luot xep hang lau khong dung state cu)
+          fetch-depth: 1
+      - name: Cau hinh git
+        run: |
+          git config user.name "ct2-bot"
+          git config user.email "ct2-bot@users.noreply.github.com"
+          git pull --rebase -q
+      - name: Tin Telegram thu
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.thu_tele }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 -X utf8 -B ct2_cloud.py --thu-tele
+      - name: Self-test
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.thu_tele) }}
+        run: python3 -X utf8 -B ct2_cloud_test.py > /dev/null && echo "self-test OK"
+      - name: Chay CT2 (vong lap kiem gia ~20 s, commit dinh ky 12 phut)
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.thu_tele) }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 -X utf8 -B -u ct2_cloud.py --git --giay 20 --phut "${{ inputs.phut || '345' }}"

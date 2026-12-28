@@ -1,0 +1,8 @@
+.env
+*.env
+*.tmp
+__pycache__/
+*.pyc
+data/
+cache/
+okx_wf/

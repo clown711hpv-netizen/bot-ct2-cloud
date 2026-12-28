@@ -1,0 +1,14 @@
+{
+ "version": "CT-2.0",
+ "cash": 490.3715312077065,
+ "peak": 510.67572847686006,
+ "pos": {},
+ "cool": {
+  "ADAUSDT": 1797573944814,
+  "ATOMUSDT": 1797613640538,
+  "NEARUSDT": 1798187490000
+ },
+ "killed": false,
+ "kill_t": null,
+ "last_bar": 1798401600000
+}
