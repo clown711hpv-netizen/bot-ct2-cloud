@@ -11,13 +11,13 @@
  "killed": false,
  "kill_t": null,
  "last_bar": 1798401600000,
- "t_kiem": 1798427273424,
+ "t_kiem": 1798428001406,
  "nguon": "OKX USDT-SWAP (GitHub Actions)",
  "luot": {
   "bat_dau": 1798425813231,
   "ho_truoc_s": 256.778,
-  "vong": 72,
-  "khoang_tb_s": 20.3,
+  "vong": 108,
+  "khoang_tb_s": 20.2,
   "khoang_max_s": 21.8
  },
  "lich_su_luot": [
