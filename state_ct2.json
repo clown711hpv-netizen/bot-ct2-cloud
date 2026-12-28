@@ -11,6 +11,24 @@
  "killed": false,
  "kill_t": null,
  "last_bar": 1798401600000,
- "t_kiem": 1798423217973,
- "nguon": "OKX USDT-SWAP (GitHub Actions)"
+ "t_kiem": 1798423442070,
+ "nguon": "OKX USDT-SWAP (GitHub Actions)",
+ "luot": {
+  "bat_dau": 1798423217973,
+  "ho_truoc_s": null,
+  "vong": 11,
+  "khoang_tb_s": 20.3,
+  "khoang_max_s": 20.5,
+  "ket_thuc": 1798423442288
+ },
+ "lich_su_luot": [
+  {
+   "bat_dau": 1798423217973,
+   "ho_truoc_s": null,
+   "vong": 11,
+   "khoang_tb_s": 20.3,
+   "khoang_max_s": 20.5,
+   "ket_thuc": 1798423442288
+  }
+ ]
 }
