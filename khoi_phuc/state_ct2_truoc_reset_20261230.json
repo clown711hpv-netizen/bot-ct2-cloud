@@ -1,0 +1,147 @@
+{
+ "version": "CT-2.0",
+ "cash": 485.2789669696099,
+ "peak": 510.67572847686006,
+ "pos": {
+  "AVAXUSDT": {
+   "side": -1,
+   "entry": 5.531233,
+   "qty": 14.948351696320394,
+   "stop": 5.845448798972506,
+   "best": 5.483,
+   "t_in": 1798444808611,
+   "fee": 0.04134140809914668,
+   "fund": -0.0033977311390034396,
+   "risk0": 4.697008271581331,
+   "trailed": false,
+   "fund_from": 1798588800000,
+   "bar_xet": 1798588800000,
+   "m1_xong": 1798604100000,
+   "nen_tin_hieu": 1798430400000
+  },
+  "XRPUSDT": {
+   "side": -1,
+   "entry": 0.75872045,
+   "qty": 112.56950548817704,
+   "stop": 0.8003613092435025,
+   "best": 0.7471,
+   "t_in": 1798473614939,
+   "fee": 0.04270439293013358,
+   "fund": 0.0023222536260193083,
+   "risk0": 4.687490933143856,
+   "trailed": false,
+   "fund_from": 1798588800000,
+   "bar_xet": 1798588800000,
+   "m1_xong": 1798604100000,
+   "nen_tin_hieu": 1798459200000
+  }
+ },
+ "cool": {
+  "ADAUSDT": 1797573944814,
+  "ATOMUSDT": 1797613640538,
+  "NEARUSDT": 1798187490000,
+  "FILUSDT": 1798633958199
+ },
+ "killed": false,
+ "kill_t": null,
+ "last_bar": 1798588800000,
+ "t_kiem": 1798604202663,
+ "nguon": "OKX USDT-SWAP (GitHub Actions)",
+ "luot": {
+  "bat_dau": 1798591437862,
+  "ho_truoc_s": 13.575,
+  "vong": 609,
+  "khoang_tb_s": 20.6,
+  "khoang_max_s": 66.6
+ },
+ "lich_su_luot": [
+  {
+   "bat_dau": 1798423217973,
+   "ho_truoc_s": null,
+   "vong": 11,
+   "khoang_tb_s": 20.3,
+   "khoang_max_s": 20.5,
+   "ket_thuc": 1798423442288
+  },
+  {
+   "bat_dau": 1798423455607,
+   "ho_truoc_s": 13.537,
+   "vong": 11,
+   "khoang_tb_s": 20.2,
+   "khoang_max_s": 20.4,
+   "ket_thuc": 1798423679995
+  },
+  {
+   "bat_dau": 1798425393329,
+   "ho_truoc_s": 207.897,
+   "vong": 8,
+   "khoang_tb_s": 20.2,
+   "khoang_max_s": 20.5,
+   "ket_thuc": 1798425556652
+  },
+  {
+   "bat_dau": 1798425813231,
+   "ho_truoc_s": 256.778,
+   "vong": 1016,
+   "khoang_tb_s": 20.4,
+   "khoang_max_s": 71.1,
+   "ket_thuc": 1798446496266
+  },
+  {
+   "bat_dau": 1798446509569,
+   "ho_truoc_s": 13.708,
+   "vong": 1012,
+   "khoang_tb_s": 20.4,
+   "khoang_max_s": 66.7,
+   "ket_thuc": 1798467203636
+  },
+  {
+   "bat_dau": 1798467229299,
+   "ho_truoc_s": 26.174,
+   "vong": 1011,
+   "khoang_tb_s": 20.5,
+   "khoang_max_s": 60.7,
+   "ket_thuc": 1798487917208
+  },
+  {
+   "bat_dau": 1798487931832,
+   "ho_truoc_s": 15.078,
+   "vong": 1002,
+   "khoang_tb_s": 20.6,
+   "khoang_max_s": 59.6,
+   "ket_thuc": 1798508613995
+  },
+  {
+   "bat_dau": 1798508630487,
+   "ho_truoc_s": 17.027,
+   "vong": 993,
+   "khoang_tb_s": 20.8,
+   "khoang_max_s": 68.9,
+   "ket_thuc": 1798529317933
+  },
+  {
+   "bat_dau": 1798529331261,
+   "ho_truoc_s": 14.433,
+   "vong": 988,
+   "khoang_tb_s": 20.9,
+   "khoang_max_s": 70.0,
+   "ket_thuc": 1798550011615
+  },
+  {
+   "bat_dau": 1798550027005,
+   "ho_truoc_s": 15.965,
+   "vong": 1000,
+   "khoang_tb_s": 20.7,
+   "khoang_max_s": 69.7,
+   "ket_thuc": 1798570718129
+  },
+  {
+   "bat_dau": 1798570742787,
+   "ho_truoc_s": 25.373,
+   "vong": 1000,
+   "khoang_tb_s": 20.7,
+   "khoang_max_s": 70.3,
+   "ket_thuc": 1798591424952
+  }
+ ]
+}

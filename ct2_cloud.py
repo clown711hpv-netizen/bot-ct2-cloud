@@ -308,8 +308,9 @@ class Engine:
 
 # ───────────────────────── bot chạy một lượt dài ─────────────────────────
 class Bot:
-    def __init__(self, api, clock=None, sleep=None, committer=None, notifier=None, thu_muc=HERE, c=None):
+    def __init__(self, api, clock=None, sleep=None, committer=None, notifier=None, thu_muc=HERE, c=None, bang=None):
         self.api = api
+        self.bang = bang       # hàm (bot) → bảng theo dõi (chuỗi ```…```); None = không kèm bảng (test)
         self.clock = clock or (lambda: int(time.time() * 1000))
         self.sleep = sleep or time.sleep
         self.committer = committer
@@ -332,6 +333,12 @@ class Bot:
             f.write(line + "\n")
 
     def bao(self, msg):
+        # 30/12/2026 Tuấn Anh: mỗi tin VÀO/ĐÓNG kèm BẢNG THEO DÕI tất cả bot (bang_theo_doi.py, đọc repo future qua raw)
+        if self.bang:
+            try:
+                msg = msg + "\n" + self.bang(self)
+            except Exception as e:
+                msg = msg + f"\n(bảng theo dõi lỗi: {type(e).__name__})"
         self.tin.append(msg)
         if self.notifier:
             try:
@@ -561,11 +568,34 @@ def git_commit(msg):
     print("⚠ push lỗi:", r.stderr[-300:], flush=True)
 
 
+def bang_theo_doi(bot):
+    """30/12/2026: bảng theo dõi tất cả bot – CT2 từ bộ nhớ lượt này (đúng sau vào/đóng), future đọc raw GitHub."""
+    import bang_theo_doi as BT
+    e = bot.eng
+    st2 = {"cash": e.cash, "peak": e.peak, "pos": e.pos, "killed": e.killed, "reset_von": bot.st.get("reset_von")}
+    tr2 = []
+    if os.path.exists(bot.f_trades):
+        with open(bot.f_trades, encoding="utf-8", newline="") as f:
+            tr2 = list(csv.DictReader(f))
+    fut = BT.doc_future_raw()
+    gia = BT.gia_okx()
+    bot_chay = True
+    if fut:
+        t = fut["state"].get("t_vong_cuoi_ms")
+        bot_chay = bool(t) and (time.time() * 1000 - t) <= 10 * M1
+    return BT.dung_bang(fut, (st2, tr2), gia, bot_chay=bot_chay)
+
+
 def telegram(msg):
     tok, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     if not tok or not chat:
         return False
-    data = urllib.parse.urlencode({"chat_id": chat, "text": msg}).encode()
+    import html                       # 30/12/2026: ``` → <pre> (bảng theo dõi) như bot future
+    parts = msg.split("```")
+    body = "\n".join(x for x in ((f"<pre>{html.escape(p.strip(chr(10)))}</pre>" if i % 2 else html.escape(p.strip(chr(10))))
+                                 for i, p in enumerate(parts)) if x)
+    data = urllib.parse.urlencode({"chat_id": chat, "text": body[:4096], "parse_mode": "HTML",
+                                   "disable_web_page_preview": "true"}).encode()
     urllib.request.urlopen(urllib.request.Request(f"https://api.telegram.org/bot{tok}/sendMessage", data=data), timeout=20).read()
     return True
 
@@ -581,7 +611,7 @@ def main():
         ok = telegram("CT2 đã chuyển lên GitHub – tin thử")
         print("đã gửi tin thử" if ok else "⚠ thiếu secret TELEGRAM_* – không gửi")
         return
-    bot = Bot(OkxApi(), committer=git_commit if a.git else None, notifier=telegram)
+    bot = Bot(OkxApi(), committer=git_commit if a.git else None, notifier=telegram, bang=bang_theo_doi)
     bot.chay(a.phut, a.giay)
 
 
