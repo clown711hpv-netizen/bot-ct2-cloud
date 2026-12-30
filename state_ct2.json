@@ -16,7 +16,7 @@
    "trailed": false,
    "fund_from": 1798646400000,
    "bar_xet": 1798646400000,
-   "m1_xong": 1798667640000,
+   "m1_xong": 1798668360000,
    "nen_tin_hieu": 1798430400000
   },
   "XRPUSDT": {
@@ -32,7 +32,7 @@
    "trailed": false,
    "fund_from": 1798646400000,
    "bar_xet": 1798646400000,
-   "m1_xong": 1798667640000,
+   "m1_xong": 1798668360000,
    "nen_tin_hieu": 1798459200000
   }
  },
@@ -45,12 +45,12 @@
  "killed": false,
  "kill_t": null,
  "last_bar": 1798646400000,
- "t_kiem": 1798667731684,
+ "t_kiem": 1798668467385,
  "nguon": "OKX USDT-SWAP (GitHub Actions)",
  "luot": {
   "bat_dau": 1798666992798,
   "ho_truoc_s": 25.947,
-  "vong": 36,
+  "vong": 72,
   "khoang_tb_s": 20.5,
   "khoang_max_s": 21.5
  },
