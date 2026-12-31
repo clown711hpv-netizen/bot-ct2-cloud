@@ -1,6 +1,6 @@
 {
  "version": "CT-2.0",
- "cash": 500.0131902014859,
+ "cash": 499.9867738879198,
  "peak": 501.8856863001129,
  "pos": {
   "AVAXUSDT": {
@@ -15,8 +15,8 @@
    "risk0": 4.697008271581331,
    "trailed": false,
    "fund_from": 1798675200000,
-   "bar_xet": 1798660800000,
-   "m1_xong": 1798689060000,
+   "bar_xet": 1798675200000,
+   "m1_xong": 1798689780000,
    "nen_tin_hieu": 1798430400000
   },
   "XRPUSDT": {
@@ -31,9 +31,25 @@
    "risk0": 4.687490933143856,
    "trailed": false,
    "fund_from": 1798675200000,
-   "bar_xet": 1798660800000,
-   "m1_xong": 1798689060000,
+   "bar_xet": 1798675200000,
+   "m1_xong": 1798689780000,
    "nen_tin_hieu": 1798459200000
+  },
+  "NEARUSDT": {
+   "side": 1,
+   "entry": 2.653326,
+   "qty": 19.911849178010563,
+   "stop": 2.4110677420666184,
+   "best": 2.653326,
+   "t_in": 1798689612186,
+   "fee": 0.02641631356604703,
+   "fund": 0.0,
+   "risk0": 4.8238098940970735,
+   "trailed": false,
+   "fund_from": 1798689612186,
+   "bar_xet": 1798675200000,
+   "m1_xong": 1798689780000,
+   "nen_tin_hieu": 1798675200000
   }
  },
  "cool": {
@@ -44,15 +60,15 @@
  },
  "killed": false,
  "kill_t": null,
- "last_bar": 1798660800000,
- "t_kiem": 1798689137606,
+ "last_bar": 1798675200000,
+ "t_kiem": 1798689872942,
  "nguon": "OKX USDT-SWAP (GitHub Actions)",
  "luot": {
   "bat_dau": 1798687691343,
   "ho_truoc_s": 13.298,
-  "vong": 70,
-  "khoang_tb_s": 20.6,
-  "khoang_max_s": 20.9
+  "vong": 103,
+  "khoang_tb_s": 21.2,
+  "khoang_max_s": 73.1
  },
  "lich_su_luot": [
   {
