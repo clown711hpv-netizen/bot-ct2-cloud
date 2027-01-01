@@ -8,15 +8,15 @@
    "entry": 5.531233,
    "qty": 14.948351696320394,
    "stop": 5.845448798972506,
-   "best": 5.483,
+   "best": 5.478,
    "t_in": 1798444808611,
    "fee": 0.04134140809914668,
    "fund": -0.0002080144122929377,
    "risk0": 4.697008271581331,
    "trailed": false,
    "fund_from": 1798761600000,
-   "bar_xet": 1798747200000,
-   "m1_xong": 1798775580000,
+   "bar_xet": 1798761600000,
+   "m1_xong": 1798776360000,
    "nen_tin_hieu": 1798430400000
   },
   "XRPUSDT": {
@@ -31,8 +31,8 @@
    "risk0": 4.687490933143856,
    "trailed": false,
    "fund_from": 1798761600000,
-   "bar_xet": 1798747200000,
-   "m1_xong": 1798775580000,
+   "bar_xet": 1798761600000,
+   "m1_xong": 1798776360000,
    "nen_tin_hieu": 1798459200000
   },
   "NEARUSDT": {
@@ -47,8 +47,8 @@
    "risk0": 4.8238098940970735,
    "trailed": false,
    "fund_from": 1798761600000,
-   "bar_xet": 1798747200000,
-   "m1_xong": 1798775580000,
+   "bar_xet": 1798761600000,
+   "m1_xong": 1798776360000,
    "nen_tin_hieu": 1798675200000
   }
  },
@@ -60,15 +60,15 @@
  },
  "killed": false,
  "kill_t": null,
- "last_bar": 1798747200000,
- "t_kiem": 1798775684785,
+ "last_bar": 1798761600000,
+ "t_kiem": 1798776422441,
  "nguon": "OKX USDT-SWAP (GitHub Actions)",
  "luot": {
   "bat_dau": 1798770524945,
   "ho_truoc_s": 11.465,
-  "vong": 251,
-  "khoang_tb_s": 20.6,
-  "khoang_max_s": 21.0
+  "vong": 285,
+  "khoang_tb_s": 20.7,
+  "khoang_max_s": 59.3
  },
  "lich_su_luot": [
   {
