@@ -68,7 +68,8 @@
   "ho_truoc_s": 11.465,
   "vong": 1003,
   "khoang_tb_s": 20.6,
-  "khoang_max_s": 59.3
+  "khoang_max_s": 59.3,
+  "ket_thuc": 1798791214168
  },
  "lich_su_luot": [
   {
@@ -222,6 +223,14 @@
    "khoang_tb_s": 20.7,
    "khoang_max_s": 59.1,
    "ket_thuc": 1798770514029
+  },
+  {
+   "bat_dau": 1798770524945,
+   "ho_truoc_s": 11.465,
+   "vong": 1003,
+   "khoang_tb_s": 20.6,
+   "khoang_max_s": 59.3,
+   "ket_thuc": 1798791214168
   }
  ],
  "reset_von": {
